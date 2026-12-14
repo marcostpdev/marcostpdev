@@ -36,7 +36,7 @@ No meu dia a dia, construo **automações e produtos próprios** — da concepç
 
 Plataforma que criei para **agendar e publicar conteúdo no Instagram, Facebook e TikTok em um só lugar**, com calendário de agendamentos, biblioteca de mídias e histórico de publicações. Na página de acesso você também encontra um **vídeo tutorial** mostrando como funciona.
 
-👉 **[Acessar o Publix](https://postador-automatico-nu.vercel.app/login)** · [Ver o repositório](https://github.com/marcostpdev/postador-automatico)
+👉 **[Acessar o Publix](https://publix-postador.vercel.app/login)** · [Ver o repositório](https://github.com/marcostpdev/postador-automatico)
 
 ### 🎬 Estúdio de Novelinhas
 
