@@ -2,7 +2,7 @@
 
 # Olá, eu sou o Marcos 👋
 
-### Construo automações e produtos digitais que resolvem problemas reais
+### Estudante de Economia e de Ciência da Computação · Desenvolvedor web
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -22,35 +22,31 @@
 
 ## 💡 Sobre mim
 
-Sou estudante de **Economia** e de **Ciência da Computação na Estácio** — duas graduações que se complementam no meu trabalho: entendo de negócio, números e comportamento de mercado, e transformo esse olhar em produtos que as pessoas realmente usam.
-
-No meu dia a dia, construo **automações e produtos próprios** — da concepção à publicação. Gosto de entender o problema de verdade, prototipar rápido, ouvir quem usa e melhorar um passo de cada vez. Para mim, tecnologia boa é aquela que economiza tempo, simplifica a rotina e abre espaço para criar.
+Sou estudante de **Economia** e de **Ciência da Computação na Estácio**. Desenvolvo aplicações web com TypeScript, Next.js, React e Node.js, com banco de dados PostgreSQL e publicação na Vercel.
 
 - 🎓 **Duas graduações em andamento: Economia e Ciência da Computação** (Ciência da Computação na Estácio)
-- 🛠️ Construo automações e produtos próprios, do zero ao ar
-- 💻 Programo minhas soluções de ponta a ponta: interface, servidor, banco de dados e integrações
-- 🌱 Aprendo todos os dias, construindo — é assim que eu evoluo
-- 💬 Aberto a conversar sobre tecnologia, automação e novos projetos
+- 💻 Desenvolvimento web: interface, servidor, banco de dados e integrações
+- 💬 Aberto a conversar sobre tecnologia e novos projetos
 
 ---
 
 ## 🚀 Projetos em destaque
 
-### 📣 Publix — automação de postagens
+### 📣 Publix
 
-Plataforma que criei para **agendar e publicar conteúdo no Instagram, Facebook e TikTok em um só lugar**, com calendário de agendamentos, biblioteca de mídias e histórico de publicações. Na página de acesso você também encontra um **vídeo tutorial** mostrando como funciona.
+Aplicação web para agendar e publicar conteúdo no Instagram, Facebook e TikTok, com calendário de agendamentos, biblioteca de mídias e histórico de publicações.
 
 👉 **[Acessar o Publix](https://publix-postador.vercel.app/login)** · [Ver o repositório](https://github.com/marcostpdev/postador-automatico)
 
 ### 🎬 Estúdio de Novelinhas
 
-Plataforma criativa que desenvolvi para **produzir novelinhas em vídeo**: organização de roteiros, personagens, cenários e cenas, do roteiro à capa.
+Aplicação web para produzir novelinhas em vídeo: roteiros, personagens, cenários e cenas, do roteiro à capa.
 
 👉 **[Conhecer o Estúdio de Novelinhas](https://estudio-novelinhas.vercel.app)** · [Ver o repositório](https://github.com/marcostpdev/estudio-novelinhas)
 
-### 📚 BitStudy — plataforma de estudos
+### 📚 BitStudy
 
-Plataforma de estudos que construí para levar o conhecimento a outro nível: **simulados, flashcards e acompanhamento do meu progresso** de forma organizada.
+Aplicação web de estudos com simulados, flashcards e acompanhamento de progresso.
 
 ---
 
@@ -84,21 +80,6 @@ Plataforma de estudos que construí para levar o conhecimento a outro nível: **
 
 ---
 
-## 🎯 Como eu trabalho
-
-- **Problema primeiro:** entendo a dor de quem usa antes de escrever código
-- **Produto no ar:** prefiro entregar algo funcionando e melhorar com uso real
-- **Ponta a ponta:** cuido da interface, do servidor, do banco de dados e das integrações
-- **Melhoria contínua:** cada projeto me ensina algo novo para o próximo
-
----
-
 ## 📬 Contato
 
-Você me encontra aqui no GitHub: **[@marcostpdev](https://github.com/marcostpdev)**
-
-<div align="center">
-
-⭐ Obrigado pela visita! Explore meus projetos e fique à vontade para conversar.
-
-</div>
+GitHub: **[@marcostpdev](https://github.com/marcostpdev)**
