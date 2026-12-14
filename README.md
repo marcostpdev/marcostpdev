@@ -24,7 +24,7 @@ No meu dia a dia, construo **automações e produtos próprios** — da concepç
 
 - 🎓 Estudante de Ciência da Computação na Estácio
 - 🛠️ Construo automações e produtos próprios, do zero ao ar
-- 🤖 Trabalho com inteligência artificial aplicada a produtos reais
+- 💻 Programo minhas soluções de ponta a ponta: interface, servidor, banco de dados e integrações
 - 🌱 Aprendo todos os dias, construindo — é assim que eu evoluo
 - 💬 Aberto a conversar sobre tecnologia, automação e novos projetos
 
@@ -40,13 +40,13 @@ Plataforma que criei para **agendar e publicar conteúdo no Instagram, Facebook 
 
 ### 🎬 Estúdio de Novelinhas
 
-Plataforma criativa que desenvolvi para **produzir novelinhas em vídeo**: roteiro com IA, personagens consistentes, cenas, narração e montagem — tudo em um fluxo pensado para quem cria conteúdo.
+Plataforma criativa que desenvolvi para **produzir novelinhas em vídeo**: organização de roteiros, personagens consistentes, cenas, narração e montagem — tudo em um fluxo pensado para quem cria conteúdo.
 
 👉 **[Conhecer o Estúdio de Novelinhas](https://estudio-novelinhas.vercel.app)** · [Ver o repositório](https://github.com/marcostpdev/estudio-novelinhas)
 
-### 📚 BitStudy — estudos com inteligência artificial
+### 📚 BitStudy — plataforma de estudos
 
-Plataforma de estudos que construí para levar o conhecimento a outro nível: **simulados, flashcards, mapas mentais, cronômetro Pomodoro e biblioteca de materiais**, com apoio de IA para estudar de forma mais inteligente.
+Plataforma de estudos que construí para levar o conhecimento a outro nível: **simulados, flashcards, mapas mentais, cronômetro Pomodoro e biblioteca de materiais**, com recursos para organizar a rotina e estudar com mais foco e constância.
 
 👉 **[Conhecer o BitStudy](https://bitstudy-pi.vercel.app)**
 
@@ -61,7 +61,7 @@ Plataforma de estudos que construí para levar o conhecimento a outro nível: **
 | **Banco de dados** | PostgreSQL · Supabase |
 | **Infraestrutura e deploy** | Vercel |
 | **Integrações** | APIs da Meta |
-| **Inteligência artificial** | IA aplicada · Gemini |
+| **Automação** | Publicação programada · integração entre plataformas |
 
 ---
 
