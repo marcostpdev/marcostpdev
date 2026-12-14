@@ -8,9 +8,13 @@
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+![Meta Graph API](https://img.shields.io/badge/Meta_Graph_API-0668E1?style=for-the-badge&logo=meta&logoColor=white)
 
 </div>
 
@@ -18,11 +22,11 @@
 
 ## 💡 Sobre mim
 
-Sou estudante de **Ciência da Computação na Estácio** e apaixonado por transformar ideias em produtos que as pessoas realmente usam.
+Sou estudante de **Economia** e de **Ciência da Computação na Estácio** — duas graduações que se complementam no meu trabalho: entendo de negócio, números e comportamento de mercado, e transformo esse olhar em produtos que as pessoas realmente usam.
 
 No meu dia a dia, construo **automações e produtos próprios** — da concepção à publicação. Gosto de entender o problema de verdade, prototipar rápido, ouvir quem usa e melhorar um passo de cada vez. Para mim, tecnologia boa é aquela que economiza tempo, simplifica a rotina e abre espaço para criar.
 
-- 🎓 Estudante de Ciência da Computação na Estácio
+- 🎓 **Duas graduações em andamento: Economia e Ciência da Computação** (Ciência da Computação na Estácio)
 - 🛠️ Construo automações e produtos próprios, do zero ao ar
 - 💻 Programo minhas soluções de ponta a ponta: interface, servidor, banco de dados e integrações
 - 🌱 Aprendo todos os dias, construindo — é assim que eu evoluo
@@ -40,50 +44,61 @@ Plataforma que criei para **agendar e publicar conteúdo no Instagram, Facebook 
 
 ### 🎬 Estúdio de Novelinhas
 
-Plataforma criativa que desenvolvi para **produzir novelinhas em vídeo**: organização de roteiros, personagens consistentes, cenas, narração e montagem — tudo em um fluxo pensado para quem cria conteúdo.
+Plataforma criativa que desenvolvi para **produzir novelinhas em vídeo**: organização de roteiros, personagens, cenários e cenas, do roteiro à capa.
 
 👉 **[Conhecer o Estúdio de Novelinhas](https://estudio-novelinhas.vercel.app)** · [Ver o repositório](https://github.com/marcostpdev/estudio-novelinhas)
 
 ### 📚 BitStudy — plataforma de estudos
 
-Plataforma de estudos que construí para levar o conhecimento a outro nível: **simulados, flashcards, mapas mentais, cronômetro Pomodoro e biblioteca de materiais**, com recursos para organizar a rotina e estudar com mais foco e constância.
-
-👉 **[Conhecer o BitStudy](https://bitstudy-pi.vercel.app)**
+Plataforma de estudos que construí para levar o conhecimento a outro nível: **simulados, flashcards e acompanhamento do meu progresso** de forma organizada.
 
 ---
 
-## 🧰 Minha stack
+## 🧰 Tecnologias por projeto
+
+### 📣 Publix ([postador-automatico](https://github.com/marcostpdev/postador-automatico))
+
+- **Interface:** TypeScript, Next.js, React, Tailwind CSS e PWA
+- **Servidor:** Node.js
+- **Banco de dados:** PostgreSQL, Supabase e Drizzle ORM
+- **Integrações e publicação:** Graph API da Meta e Vercel
+
+### 🎬 Estúdio de Novelinhas ([estudio-novelinhas](https://github.com/marcostpdev/estudio-novelinhas))
+
+- **Interface:** HTML5, CSS3 e JavaScript
+- **Dados no navegador:** localStorage
+- **Publicação:** Vercel (site estático)
+
+---
+
+## 🛠️ Minha stack principal
 
 | Área | Tecnologias |
 | --- | --- |
-| **Linguagem e front-end** | TypeScript · Next.js · React |
-| **Back-end** | Node.js |
-| **Banco de dados** | PostgreSQL · Supabase |
-| **Infraestrutura e deploy** | Vercel |
-| **Integrações** | APIs da Meta |
-| **Automação** | Publicação programada · integração entre plataformas |
+| Linguagens | TypeScript, JavaScript |
+| Front-end | Next.js, React, Tailwind CSS, PWA, HTML5, CSS3 |
+| Back-end | Node.js |
+| Banco de dados | PostgreSQL, Supabase, Drizzle ORM |
+| Integrações | Graph API da Meta |
+| Publicação | Vercel |
 
 ---
 
-## 🔭 O que estou construindo agora
+## 🎯 Como eu trabalho
 
-- Evoluindo o **Publix**, para deixar a automação de postagens cada vez mais simples e confiável
-- Aprimorando o **Estúdio de Novelinhas** e o **BitStudy** com base no uso real
-- Aprofundando meus estudos em Ciência da Computação e aplicando o que aprendo nos meus produtos
-
----
-
-## 🤝 Vamos conversar?
-
-Se você tem uma ideia, um projeto ou só quer trocar uma ideia sobre tecnologia e automação, me chama:
-
-- 💬 **WhatsApp:** [(21) 98685-5627](https://wa.me/5521986855627)
-- 🐙 **GitHub:** [@marcostpdev](https://github.com/marcostpdev)
+- **Problema primeiro:** entendo a dor de quem usa antes de escrever código
+- **Produto no ar:** prefiro entregar algo funcionando e melhorar com uso real
+- **Ponta a ponta:** cuido da interface, do servidor, do banco de dados e das integrações
+- **Melhoria contínua:** cada projeto me ensina algo novo para o próximo
 
 ---
+
+## 📬 Contato
+
+Você me encontra aqui no GitHub: **[@marcostpdev](https://github.com/marcostpdev)**
 
 <div align="center">
 
-*Feito com curiosidade, café e muita vontade de construir. Obrigado pela visita!* ✨
+⭐ Obrigado pela visita! Explore meus projetos e fique à vontade para conversar.
 
 </div>
